@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">Akshat Srivastava — Software Engineer</title>
+  <desc id="desc">GitHub Dark terminal header. Code. Connect. Secure. Designed to scale. Built to perform. Backend and full-stack engineering, authentication and API security.</desc>
+  <rect x="1" y="1" width="998" height="318" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M13 1H987Q999 1 999 13V43H1V13Q1 1 13 1Z" fill="#161b22"/>
+  <path d="M1 43.5H999" stroke="#30363d"/>
+  <g font-family="Liberation Mono,DejaVu Sans Mono,Consolas,monospace" font-size="13">
+    <circle cx="23" cy="22" r="5" fill="#f85149"/><circle cx="40" cy="22" r="5" fill="#d29922"/><circle cx="57" cy="22" r="5" fill="#3fb950"/>
+    <text x="500" y="27" text-anchor="middle" fill="#9198a1">akshat@workspace: ~/profile</text>
+    <g transform="translate(902 15)" fill="none" stroke="#9198a1" stroke-width="1.5"><circle cx="4" cy="3" r="2.5"/><circle cx="4" cy="12" r="2.5"/><circle cx="14" cy="3" r="2.5"/><path d="M4 5.5V9.5M14 5.5Q14 9 4 9"/></g><text x="926" y="27" fill="#9198a1">main</text>
+    <text x="30" y="75" fill="#3fb950">$ <tspan fill="#c9d1d9">whoami</tspan></text>
+    <text x="30" y="101" fill="#f0f6fc" font-size="18" font-weight="bold">Akshat Srivastava</text>
+    <text x="30" y="122" fill="#9198a1" font-size="13">Software Engineer @ U2opia</text>
+    <text x="30" y="160" fill="#3fb950">$ <tspan fill="#c9d1d9">cat stack.txt</tspan></text>
+    <text x="30" y="185" fill="#a5d6ff">Java · Spring Boot · React</text>
+    <text x="30" y="206" fill="#a5d6ff">AWS · MySQL · Redis · Docker</text>
+    <text x="30" y="244" fill="#3fb950">$ <tspan fill="#c9d1d9">cat domains.txt</tspan></text>
+    <text x="30" y="269" fill="#a5d6ff">SaaS / CPaaS / AaaS</text>
+    <text x="30" y="295" fill="#3fb950">$</text><rect x="48" y="284" width="8" height="13" fill="#3fb950"/>
+  </g>
+  <path d="M345 65V296" stroke="#30363d"/>
+  <g font-family="Liberation Mono,DejaVu Sans Mono,Consolas,monospace">
+    <text x="373" y="78" fill="#7ee787" font-size="13">// BACKEND &amp; FULL-STACK ENGINEERING</text>
+    <text x="373" y="131" fill="#f0f6fc" font-size="37" font-weight="bold" letter-spacing="-1.6">Code. Connect. <tspan fill="#3fb950">Secure.</tspan></text>
+    <text x="373" y="160" fill="#9198a1" font-size="17">Designed to Scale. Built to Perform.</text>
+    <path d="M373 179H970" stroke="#30363d"/>
+    <g font-size="14" fill="#c9d1d9">
+      <g transform="translate(373 195)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linejoin="round"><rect x="1" y="7" width="14" height="11" rx="2"/><path d="M4 7V4a4 4 0 0 1 8 0v3M8 11v3"/></g>
+      <text x="399" y="210">Silent Network Authentication</text>
+      <g transform="translate(373 224)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linejoin="round"><path d="M8 0l7 3v6q-1 6-7 9Q1 15 1 9V3Z M5 9l2 2 4-5"/></g>
+      <text x="399" y="239">Identity APIs / API Security</text>
+      <g transform="translate(373 253)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linejoin="round"><path d="M0 5L8 0l8 5-8 5Z M0 9l8 5 8-5 M0 13l8 5 8-5"/></g>
+      <text x="399" y="268">Building developer-first tools</text>
+    </g>
+    <rect x="788" y="254" width="182" height="32" rx="6" fill="#12261c" stroke="#238636"/>
+    <text x="879" y="274" fill="#7ee787" font-size="14" text-anchor="middle">tokenly.codes</text>
+  </g>
+</svg>
