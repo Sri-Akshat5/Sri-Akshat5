@@ -1,206 +1,154 @@
-
+<!-- Profile README · Sri-Akshat5 -->
 <div align="center">
-
-# Hey, I'm Akshat 👋
-
-**Software Engineer @ U2opia | Backend & Full-Stack Developer**
-
-## Code. Connect. Secure.
-
-*Designed to Scale. Built to Perform.*
-
-![Backend](https://img.shields.io/badge/Backend-Engineering-0D1117?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-238636?style=flat-square)
-![API Security](https://img.shields.io/badge/API-Security-0D1117?style=flat-square)
-![SNA](https://img.shields.io/badge/Silent_Network_Authentication-238636?style=flat-square)
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://akshat-srivastava-navy.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sriakshat5/)
-[![Tokenly](https://img.shields.io/badge/Tokenly.codes-238636?style=for-the-badge&logo=letsencrypt&logoColor=white)](https://tokenly.codes/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshatsrivastava566@gmail.com)
-
+  <img src="./terminal-header.svg" width="100%" alt="Akshat Srivastava — Software Engineer at U2opia. Code. Connect. Secure. Backend and full-stack engineering, Silent Network Authentication and API Security." />
 </div>
+
+<p align="center">
+  <a href="https://akshat-srivastava-navy.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sriakshat5/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=58A6FF" /></a>
+  <a href="https://tokenly.codes/"><img alt="Tokenly.codes" src="https://img.shields.io/badge/Tokenly.codes-161B22?style=for-the-badge&amp;logo=letsencrypt&amp;logoColor=3FB950" /></a>
+  <a href="mailto:akshatsrivastava566@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=F85149" /></a>
+</p>
+
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#stack">Stack</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#learning">Learning</a> ·
+  <a href="#activity">Activity</a>
+</p>
 
 ---
 
-## ~/developer
+<a name="about"></a>
 
-I'm a software engineer who enjoys building scalable backend systems, secure authentication platforms, and developer-first tools.
+## `$ whoami`
 
-Currently engineering at **U2opia**, working across telecommunications, digital identity, real-time communication, and cloud-native applications.
+I'm a software engineer based in India, currently building software at **U2opia**. I enjoy working on backend systems, secure authentication, real-time communication and developer tools.
 
-```yaml
-developer:
-  name: Akshat Srivastava
-  role: Software Engineer
-  location: India
+I like understanding how systems work, making them simpler, and solving problems through code.
 
-  focus:
-    - Backend Engineering
-    - Full-Stack Development
-    - Microservices
-    - Cloud Architecture
-
-  specialization:
-    - Silent Network Authentication
-    - Identity APIs
-    - Authentication & Authorization
-    - API Security
-
-  domains: [SaaS, CPaaS, AaaS]
-
-  exploring:
-    - Distributed Systems
-    - System Design
-    - Generative AI
-    - Developer Tools
+```text
+focus     : Backend Engineering / Full-Stack / Microservices
+security  : Silent Network Authentication / Identity APIs / API Security
+domains   : SaaS / CPaaS / AaaS
+exploring : Distributed Systems / System Design / Generative AI
 ```
 
-## Tech Stack
+<a name="stack"></a>
 
-| Category | Technologies |
+## `$ ls stack/`
+
+| Directory | Toolkit |
 | :--- | :--- |
-| Languages | ![Languages](https://skillicons.dev/icons?i=java,python,js,ts&theme=dark) |
-| Backend | ![Backend](https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,maven&theme=dark) |
-| Frontend | ![Frontend](https://skillicons.dev/icons?i=react,vue,vite,tailwind,html,css&theme=dark) |
-| Database | ![Database](https://skillicons.dev/icons?i=mysql,mongodb,dynamodb,redis&theme=dark) |
-| Cloud & DevOps | ![Cloud](https://skillicons.dev/icons?i=aws,gcp,docker,nginx,linux&theme=dark) |
-| Developer Tools | ![Tools](https://skillicons.dev/icons?i=git,github,gitlab,postman,idea,vscode,grafana&theme=dark) |
+| `languages/` | <img src="https://skillicons.dev/icons?i=java,python,js,ts&amp;theme=dark" height="36" alt="Java, Python, JavaScript, TypeScript" /> |
+| `backend/` | <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,maven&amp;theme=dark" height="36" alt="Spring Boot, FastAPI, Node.js, Express, Maven" /> |
+| `frontend/` | <img src="https://skillicons.dev/icons?i=react,vue,vite,tailwind,html,css&amp;theme=dark" height="36" alt="React, Vue, Vite, Tailwind CSS, HTML, CSS" /> |
+| `data/` | <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis&amp;theme=dark" height="36" alt="MySQL, MongoDB, Redis" /> <br> `DynamoDB` |
+| `infra/` | <img src="https://skillicons.dev/icons?i=aws,gcp,docker,nginx,linux&amp;theme=dark" height="36" alt="AWS, GCP, Docker, Nginx, Linux" /> |
+| `tools/` | <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,idea,vscode&amp;theme=dark" height="36" alt="Git, GitHub, GitLab, Postman, IntelliJ IDEA, VS Code" /> |
 
 <details>
-<summary><b>More technologies & engineering concepts</b></summary>
+<summary><b><code>$ cat stack/details.md</code></b> — More technologies &amp; concepts</summary>
 
 <br>
 
-**Backend & Architecture**
-
-`Spring WebFlux` `REST APIs` `Microservices` `Event-Driven Architecture` `Multi-Tenancy`
-
-**Authentication & Security**
-
-`OAuth 2.0` `JWT` `PASETO` `Google Play Integrity` `API Security` `Rate Limiting`
-
-**AWS Services**
-
-`ECS` `Fargate` `S3` `SQS` `Lambda` `DynamoDB`
-
-**Generative AI**
-
-`Spring AI` `Google Gemini` `RAG` `Vector Databases` `Semantic Search`
-
-**Monitoring & Performance**
-
-`Grafana` `SonarQube` `Redis Caching` `Database Optimization`
+| Area | Technologies & concepts |
+| :--- | :--- |
+| Backend | Spring WebFlux, REST APIs, microservices, event-driven architecture, multi-tenancy |
+| Security | OAuth 2.0, JWT, PASETO, Google Play Integrity, API security, rate limiting |
+| AWS | ECS, Fargate, S3, SQS, Lambda, DynamoDB |
+| AI experiments | Spring AI, Google Gemini, RAG, vector databases, semantic search |
+| Observability | Grafana, SonarQube, caching, database optimization |
 
 </details>
 
 ---
 
-## Featured Projects
+<a name="projects"></a>
+
+## `$ ls projects/`
 
 ### [Tokenly.codes ↗](https://tokenly.codes/)
 
-A multi-tenant authentication and authorization platform designed to simplify secure application integration.
+A multi-tenant authentication and authorization platform focused on simplifying secure application integration.
 
-- Multiple authentication mechanisms
-- Configurable password hashing
-- API key management and rate limiting
-- Multi-tenant architecture
+- JWT, PASETO, session and API token authentication
+- Configurable password hashing, API key management and rate limiting
+- Multi-tenant architecture and Redis-backed caching
 
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker)
+`Java` `Spring Boot` `MySQL` `Redis` `Docker`
 
 ### Context-Aware AI Assistant
 
-An independent project exploring intelligent conversational systems, semantic search, and retrieval-augmented generation.
+An independent project exploring intelligent conversational systems, semantic search and retrieval-augmented generation.
 
-- Context-aware conversational assistance
-- Knowledge retrieval and semantic search
-- Vector-based information retrieval
+- Context-aware assistance and knowledge retrieval
+- Vector search and contextual response generation
 
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square)
-![Spring AI](https://img.shields.io/badge/Spring_AI-0D1117?style=flat-square&logo=spring)
-![Gemini](https://img.shields.io/badge/Gemini-0D1117?style=flat-square&logo=googlegemini)
-![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-0D1117?style=flat-square&logo=mongodb)
-![RAG](https://img.shields.io/badge/RAG-0D1117?style=flat-square)
+`Java` `Spring AI` `Gemini` `MongoDB Atlas` `RAG`
 
-[Explore all repositories →](https://github.com/Sri-Akshat5?tab=repositories)
+[Browse all repositories →](https://github.com/Sri-Akshat5?tab=repositories)
 
 ---
 
-## Engineering Interests
+<a name="learning"></a>
+
+## `$ cat learning.md`
 
 ```text
-Backend Engineering       → Scalable APIs & Microservices
-Authentication            → Identity, OAuth, JWT & PASETO
-Cloud Computing           → AWS & Cloud-Native Applications
-System Architecture       → Distributed & Multi-Tenant Systems
-Performance               → Caching & Database Optimization
-Generative AI             → Spring AI, RAG & Semantic Search
+├── system-design/
+│   ├── Low-Level Design (LLD)
+│   ├── High-Level Design (HLD)
+│   └── Distributed Systems
+├── java/
+│   ├── Concurrency & Multithreading
+│   └── Software Design Patterns
+└── applied-ai/
+    ├── Spring AI
+    └── Retrieval-Augmented Generation
 ```
 
-## Currently Exploring
-
-- Low-Level & High-Level System Design
-- Distributed Systems
-- Java Concurrency & Multithreading
-- Software Design Patterns
-- Spring AI & Retrieval-Augmented Generation
-
----
-
-## Coding Profiles
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/sri_akshat5/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/sri_akshat5)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sri-Akshat5)
-
-</div>
-
 <details>
-<summary><b>Competitive programming statistics</b></summary>
+<summary><b><code>$ cat interests.txt</code></b> — Engineering interests</summary>
 
 <br>
 
-<div align="center">
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/sri_akshat5?theme=dark&font=JetBrains%20Mono&animation=false)](https://leetcode.com/sri_akshat5/)
-
-</div>
+- Secure APIs and authentication systems
+- Microservices and event-driven architectures
+- Cloud-native applications and multi-tenant systems
+- Real-time communication platforms
+- Caching and performance optimization
+- Developer tools and AI-powered applications
 
 </details>
 
 ---
 
-## GitHub Activity
+<a name="activity"></a>
 
-<div align="center">
+## `$ git status`
 
-[![Repositories](https://img.shields.io/badge/Explore-Repositories-238636?style=for-the-badge&logo=github)](https://github.com/Sri-Akshat5?tab=repositories)
+<p>
+  <a href="https://github.com/Sri-Akshat5?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=3FB950" /></a>
+  <a href="https://github.com/Sri-Akshat5#js-contribution-activity"><img alt="Contributions" src="https://img.shields.io/badge/Contributions-161B22?style=for-the-badge&amp;logo=git&amp;logoColor=3FB950" /></a>
+  <a href="https://leetcode.com/sri_akshat5/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/sri_akshat5"><img alt="GeeksforGeeks" src="https://img.shields.io/badge/GeeksforGeeks-161B22?style=for-the-badge&amp;logo=geeksforgeeks&amp;logoColor=3FB950" /></a>
+</p>
 
-[View contribution activity ↗](https://github.com/Sri-Akshat5#js-contribution-activity)
+My GitHub contribution graph and coding profiles are available through the links above.
 
-</div>
+<details>
+<summary><b><code>$ cat coding-stats.txt</code></b> — LeetCode stats</summary>
+
+<br>
+
+[![LeetCode statistics](https://leetcard.jacoblin.cool/sri_akshat5?theme=dark&animation=false)](https://leetcode.com/sri_akshat5/)
+
+[Open LeetCode profile directly](https://leetcode.com/sri_akshat5/)
+
+</details>
 
 ---
 
-<div align="center">
-
-### Build. Break. Learn. Repeat.
-
-*Good software starts with understanding the problem.*
-
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/sriakshat5/)
-[![Gmail](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:akshatsrivastava566@gmail.com)
-[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/Sri-Akshat5)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Sri-Akshat5&color=238636&style=flat-square&label=Profile+Views)
-
-</div>
+<p align="center"><code>Build. Break. Learn. Repeat.</code><br><sub>Good software starts with understanding the problem.</sub></p>
