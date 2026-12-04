@@ -24,15 +24,35 @@
 
 ## `$ whoami`
 
-I'm a software engineer based in India, currently building software at **U2opia**. I enjoy working on backend systems, secure authentication, real-time communication and developer tools.
+I'm a software engineer who enjoys building scalable backend systems, secure authentication platforms, and developer-first tools.
 
-I like understanding how systems work, making them simpler, and solving problems through code.
+Currently engineering at **U2opia**, working across telecommunications, digital identity, real-time communication, and cloud-native applications.
 
-```text
-focus     : Backend Engineering / Full-Stack / Microservices
-security  : Silent Network Authentication / Identity APIs / API Security
-domains   : SaaS / CPaaS / AaaS
-exploring : Distributed Systems / System Design / Generative AI
+```yaml
+developer:
+  role: Software Engineer
+  location: India
+  yoe: 1.5+
+
+  focus:
+    - Backend Engineering
+    - Full-Stack Development
+    - Microservices
+    - Cloud Architecture
+
+  specialization:
+    - Silent Network Authentication
+    - Identity APIs
+    - Authentication & Authorization
+    - API Security
+
+  domains: [SaaS, CPaaS, AaaS]
+
+  exploring:
+    - Distributed Systems
+    - System Design
+    - Generative AI
+    - Developer Tools
 ```
 
 <a name="stack"></a>
@@ -65,11 +85,22 @@ exploring : Distributed Systems / System Design / Generative AI
 
 ---
 
+## `$ ls Engineering Interests/`
+
+```yaml
+Backend Engineering       → Scalable APIs & Microservices
+Authentication            → Identity, OAuth, JWT & PASETO
+Cloud Computing           → AWS & Cloud-Native Applications
+System Architecture       → Distributed & Multi-Tenant Systems
+Performance               → Caching & Database Optimization
+Generative AI             → Spring AI, RAG & Semantic Search
+```
+---
 <a name="projects"></a>
 
 ## `$ ls projects/`
 
-### [Tokenly.codes ↗](https://tokenly.codes/)
+### Tokenly.codes [![Visit](https://img.shields.io/badge/Visit_Website-238636?style=flat-square&logo=globe&logoColor=white)](https://tokenly.codes/)
 
 A multi-tenant authentication and authorization platform focused on simplifying secure application integration.
 
@@ -79,7 +110,7 @@ A multi-tenant authentication and authorization platform focused on simplifying 
 
 `Java` `Spring Boot` `MySQL` `Redis` `Docker`
 
-### Context-Aware AI Assistant
+### Context-Aware AI Assistant [![Visit Repo](https://img.shields.io/badge/Visit_Repository-238636?style=flat-square&logo=github&logoColor=white)](https://github.com/Sri-Akshat5/Context-Aware-AI-Assistance)
 
 An independent project exploring intelligent conversational systems, semantic search and retrieval-augmented generation.
 
@@ -96,7 +127,7 @@ An independent project exploring intelligent conversational systems, semantic se
 
 ## `$ cat learning.md`
 
-```text
+```yaml
 ├── system-design/
 │   ├── Low-Level Design (LLD)
 │   ├── High-Level Design (HLD)
@@ -151,4 +182,15 @@ My GitHub contribution graph and coding profiles are available through the links
 
 ---
 
-<p align="center"><code>Build. Break. Learn. Repeat.</code><br><sub>Good software starts with understanding the problem.</sub></p>
+<div align="center">
+
+### Build. Break. Learn. Repeat.
+
+*Good software starts with understanding the problem.*
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/sriakshat5/)
+[![Gmail](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:akshatsrivastava566@gmail.com)
+[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/Sri-Akshat5)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Sri-Akshat5&color=238636&style=flat-square&label=Profile+Views)
+</div>
